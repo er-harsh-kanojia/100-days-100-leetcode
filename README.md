@@ -17,6 +17,7 @@ Every solution here is tested (official examples + edge cases + randomised check
 | 10 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | #238 | Medium | Prefix · suffix products | [solution](day-10-product-of-array-except-self/solution.py) |
 | 11 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | #128 | Medium | HashSet · sequence start | [solution](day-11-longest-consecutive-sequence/solution.py) |
 | 12 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | #36 | Medium | HashSet · box index | [solution](day-12-valid-sudoku/solution.py) |
+| 13 | [Majority Element](https://leetcode.com/problems/majority-element/) | #169 | Easy | Boyer-Moore voting | [solution](day-13-majority-element/solution.py) |
 
 ## Run all tests
 ```bash
