@@ -19,6 +19,7 @@ Every solution here is tested (official examples + edge cases + randomised check
 | 12 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | #36 | Medium | HashSet · box index | [solution](day-12-valid-sudoku/solution.py) |
 | 13 | [Majority Element](https://leetcode.com/problems/majority-element/) | #169 | Easy | Boyer-Moore voting | [solution](day-13-majority-element/solution.py) |
 | 14 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | #560 | Medium | Prefix sum + HashMap | [solution](day-14-subarray-sum-equals-k/solution.py) |
+| 15 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | #75 | Medium | Dutch National Flag (3 pointers) | [solution](day-15-sort-colors/solution.py) |
 
 ## Run all tests
 ```bash
