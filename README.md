@@ -18,6 +18,7 @@ Every solution here is tested (official examples + edge cases + randomised check
 | 11 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | #128 | Medium | HashSet · sequence start | [solution](day-11-longest-consecutive-sequence/solution.py) |
 | 12 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | #36 | Medium | HashSet · box index | [solution](day-12-valid-sudoku/solution.py) |
 | 13 | [Majority Element](https://leetcode.com/problems/majority-element/) | #169 | Easy | Boyer-Moore voting | [solution](day-13-majority-element/solution.py) |
+| 14 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | #560 | Medium | Prefix sum + HashMap | [solution](day-14-subarray-sum-equals-k/solution.py) |
 
 ## Run all tests
 ```bash
