@@ -20,6 +20,7 @@ Every solution here is tested (official examples + edge cases + randomised check
 | 13 | [Majority Element](https://leetcode.com/problems/majority-element/) | #169 | Easy | Boyer-Moore voting | [solution](day-13-majority-element/solution.py) |
 | 14 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | #560 | Medium | Prefix sum + HashMap | [solution](day-14-subarray-sum-equals-k/solution.py) |
 | 15 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | #75 | Medium | Dutch National Flag (3 pointers) | [solution](day-15-sort-colors/solution.py) |
+| 16 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | #125 | Easy | Two pointers | [solution](day-16-valid-palindrome/solution.py) |
 
 ## Run all tests
 ```bash
